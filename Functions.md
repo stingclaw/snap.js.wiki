@@ -1,4 +1,4 @@
-Here is an exhaustive list of each function that SnapJS provides. For the condensed version, check out the [short version](http://github.com/stingclaw/snap.js/wiki/).
+Here is an exhaustive list of each function that SnapJS provides. For the condensed version, check out the [short version](http://github.com/stingclaw/snap.js/wiki/Functions-(Short)).
 
 ### char
 
