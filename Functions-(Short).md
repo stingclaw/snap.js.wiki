@@ -1,0 +1,1 @@
+Here is a condensed list of each function that SnapJS provides. For the bigger version, check out the [normal reference](https://github.com/stingclaw/snap.js/wiki/Functions).
