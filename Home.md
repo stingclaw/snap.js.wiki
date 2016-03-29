@@ -1,0 +1,1 @@
+Welcome to the SnapJS wiki! This documentation reference provides most of the things you will need to know about the SnapJS jQuery extension. However, it is still in progress, so don't be surprised if you don't find what you need. Check out the [Troubleshooting](http://www.chipthrasher.com/snap.js/#troubleshooting) section of the webpage to find out what you should do.
