@@ -60,3 +60,15 @@ For the first parameter, you can also use an object:
     selectify(values, 'myMenu');
 
 `myMenu` takes the object keys and fills that into the `val` attribute of each option. The respective value of each key is filled into the displayed text inside each `<option>` tag.
+
+### lorem
+
+This method fills a selector with a certain number of Lorem Ipsum filler paragraphs (if no parameter is given, it will fill with one paragraph), such as the following:
+
+    $('div').lorem(3);
+
+It can also be added as an attribute in an element:
+
+    <div lorem="3"></div>
+
+Both examples achieve the same effect, the latter without JavaScript.
