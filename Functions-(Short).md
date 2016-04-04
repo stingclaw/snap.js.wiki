@@ -8,11 +8,11 @@ Get a single character from a string.
 
 Returns a jQuery selector containing a `name` attribute with a specified value.
 
-### ph(value, text)
+### ph(value, text*)
 
 Gets or sets the placeholder text of a `name` selector.
 
-### val(value, text)
+### val(value, text*)
 
 Gets or sets the `value` attribute of a `name` selector.
 
@@ -20,6 +20,8 @@ Gets or sets the `value` attribute of a `name` selector.
 
 Fills a select menu with options from an object or array.
 
-### $(selector).lorem(number)
+### $(selector).lorem(number*)
 
 Fills a specified selector with a number of paragraphs of filler (Lorem Ipsum) text.
+
+* Optional
