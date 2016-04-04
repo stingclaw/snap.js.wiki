@@ -24,4 +24,4 @@ Fills a select menu with options from an object or array.
 
 Fills a specified selector with a number of paragraphs of filler (Lorem Ipsum) text.
 
-* Optional
+\* Optional
